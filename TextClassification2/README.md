@@ -13,3 +13,11 @@
    1. CNN/RNN的特征抽取
    2. 词嵌入
    3. Dropout
+
+
+
+实验结果：
+
+![main_plot](main_plot.jpg)
+
+![sub_plot](sub_plot.jpg)

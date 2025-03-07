@@ -14,3 +14,9 @@
 2. 分类器：logistic/softmax regression，损失函数、（随机）梯度下降、特征选择
 3. 数据集：训练集/验证集/测试集的划分
 4. shuffle 、batch、mini-batch
+
+
+
+实验结果：
+
+![main_plot_10000](main_plot_10000.jpg)
